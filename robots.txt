@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# No deployed domain was supplied.
+# Add an absolute Sitemap line after deployment.
